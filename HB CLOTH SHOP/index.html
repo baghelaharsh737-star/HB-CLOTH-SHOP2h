@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HB Fashion Store</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+<div class="logo">
+HB Fashion Store
+</div>
+
+<nav class="navbar" id="navbar">
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#featured">Featured</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="header-actions">
+
+<button id="darkModeBtn">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+<div class="cart-icon">
+<i class="fa-solid fa-cart-shopping"></i>
+<span id="cartCount">0</span>
+</div>
+
+<button id="menuBtn">
+<i class="fa-solid fa-bars"></i>
+</button>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1> Premium Fashion Collection </h1>
+
+<p>
+Discover trendy fashion for Men, Women, Girls and boys.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#products" class="btn">
+Shop Now
+</a>
+
+<a href="#featured" class="btn btn-outline">
+View Products
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SEARCH -->
+
+<section class="search-section">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Products...">
+
+<select id="sortProducts">
+
+<option value="default">Sort Products</option>
+
+<option value="low-high">
+Price Low to High
+</option>
+
+<option value="high-low">
+Price High to Low
+</option>
+
+<option value="name">
+Name A-Z
+</option>
+
+</select>
+
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="categories" id="categories">
+
+<h2 class="section-title">
+Shop By Category
+</h2>
+
+<div class="category-grid">
+
+<div class="category-card"
+data-category="men">
+
+<img src="images/men.jpg">
+
+<h3>Men</h3>
+
+</div>
+
+<div class="category-card"
+data-category="women">
+
+<img src="images/women.jpg">
+
+<h3>Women</h3>
+
+</div>
+
+<div class="category-card"
+data-category="girls">
+
+<img src="images/girls.jpg">
+
+<h3>Girls</h3>
+
+</div>
+
+<div class="category-card"
+data-category="boys">
+
+<img src="images/boys.jpg">
+
+<h3>boys</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FEATURED -->
+
+<section class="featured" id="featured">
+
+<h2 class="section-title">
+Treanding Products
+</h2>
+
+<div id="featuredProducts"
+class="product-grid">
+</div>
+
+<div class="center">
+
+<button id="viewAllBtn"
+class="btn">
+View All Products
+</button>
+
+</div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+<h2 class="section-title">
+All Products
+</h2>
+
+<div id="productContainer"
+class="product-grid">
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2 class="section-title">
+"Visit our shop at Mangliya, Indore (M.P.). We have many more products available. These products are only for sample display.
+</h2>
+
+<div class="contact-box">
+
+<p>
+Phone:
+<a href="tel:6263680413">
+6263680413
+</a>
+</p>
+
+<a
+href="https://wa.me/916263680413"
+target="_blank"
+class="btn">
+
+WhatsApp Us
+
+</a>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-links">
+
+<a href="#">About Us</a>
+
+<a href="#">
+Privacy Policy
+</a>
+
+<a href="#">
+Terms & Conditions
+</a>
+
+<a href="#">
+Shipping Policy
+</a>
+
+<a href="#">
+Return Policy
+</a>
+
+<a href="#">
+Contact
+</a>
+
+</div>
+
+<div class="social-icons">
+
+<a href="#">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-youtube"></i>
+</a>
+
+</div>
+
+<p>
+© 2026 HB Fashion Store.
+All Rights Reserved.
+</p>
+
+</footer>
+
+<!-- CART MODAL -->
+
+<div class="cart-modal" id="cartModal">
+
+<div class="cart-content">
+
+<h2>Your Cart</h2>
+
+<div id="cartItems">
+</div>
+
+<button class="btn"
+onclick="closeCart()">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+<!-- BACK TO TOP -->
+
+<button id="backToTop">
+↑
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
